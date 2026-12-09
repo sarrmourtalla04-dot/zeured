@@ -1,0 +1,27 @@
+{
+  "nom": "s4b",
+  "texte": "Provocations, déclarations choc, rivalités : tout cela attire les caméras, enflamme les réseaux sociaux et fait la promotion des combats. C'est aussi une réalité commerciale : plus une affiche fait parler, plus elle attire le public.",
+  "duree": 12.199,
+  "caracteres": 233,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s4b.mp3",
+    "mots": "s4b.words.json",
+    "srt": "s4b.srt"
+  },
+  "empreinte": "166976ce680318d0",
+  "cree_le": "2026-12-09T16:54:55.348Z"
+}

@@ -1,0 +1,260 @@
+[
+  {
+    "id": "w0",
+    "text": "Mais",
+    "start": 0,
+    "end": 0.267
+  },
+  {
+    "id": "w1",
+    "text": "il",
+    "start": 0.325,
+    "end": 0.476
+  },
+  {
+    "id": "w2",
+    "text": "existe",
+    "start": 0.546,
+    "end": 0.882
+  },
+  {
+    "id": "w3",
+    "text": "une",
+    "start": 0.917,
+    "end": 0.998
+  },
+  {
+    "id": "w4",
+    "text": "frontière",
+    "start": 1.033,
+    "end": 1.544
+  },
+  {
+    "id": "w5",
+    "text": "entre",
+    "start": 1.567,
+    "end": 1.788
+  },
+  {
+    "id": "w6",
+    "text": "créer",
+    "start": 1.823,
+    "end": 2.159
+  },
+  {
+    "id": "w7",
+    "text": "une",
+    "start": 2.241,
+    "end": 2.357
+  },
+  {
+    "id": "w8",
+    "text": "rivalité",
+    "start": 2.403,
+    "end": 2.844
+  },
+  {
+    "id": "w9",
+    "text": "sportive",
+    "start": 2.879,
+    "end": 3.448
+  },
+  {
+    "id": "w10",
+    "text": "et",
+    "start": 3.715,
+    "end": 3.889
+  },
+  {
+    "id": "w11",
+    "text": "banaliser",
+    "start": 3.936,
+    "end": 4.447
+  },
+  {
+    "id": "w12",
+    "text": "la",
+    "start": 4.47,
+    "end": 4.528
+  },
+  {
+    "id": "w13",
+    "text": "violence.",
+    "start": 4.586,
+    "end": 5.166
+  },
+  {
+    "id": "w14",
+    "text": "Car",
+    "start": 5.526,
+    "end": 5.724
+  },
+  {
+    "id": "w15",
+    "text": "quand",
+    "start": 5.77,
+    "end": 5.909
+  },
+  {
+    "id": "w16",
+    "text": "les",
+    "start": 5.933,
+    "end": 6.014
+  },
+  {
+    "id": "w17",
+    "text": "confrontations",
+    "start": 6.037,
+    "end": 6.676
+  },
+  {
+    "id": "w18",
+    "text": "débordent,",
+    "start": 6.699,
+    "end": 7.291
+  },
+  {
+    "id": "w19",
+    "text": "ce",
+    "start": 7.523,
+    "end": 7.616
+  },
+  {
+    "id": "w20",
+    "text": "ne",
+    "start": 7.663,
+    "end": 7.709
+  },
+  {
+    "id": "w21",
+    "text": "sont",
+    "start": 7.732,
+    "end": 7.872
+  },
+  {
+    "id": "w22",
+    "text": "pas",
+    "start": 7.895,
+    "end": 8.034
+  },
+  {
+    "id": "w23",
+    "text": "seulement",
+    "start": 8.057,
+    "end": 8.371
+  },
+  {
+    "id": "w24",
+    "text": "les",
+    "start": 8.406,
+    "end": 8.498
+  },
+  {
+    "id": "w25",
+    "text": "lutteurs",
+    "start": 8.533,
+    "end": 8.986
+  },
+  {
+    "id": "w26",
+    "text": "qui",
+    "start": 9.009,
+    "end": 9.114
+  },
+  {
+    "id": "w27",
+    "text": "sont",
+    "start": 9.16,
+    "end": 9.3
+  },
+  {
+    "id": "w28",
+    "text": "concernés.",
+    "start": 9.323,
+    "end": 9.938
+  },
+  {
+    "id": "w29",
+    "text": "Supporters,",
+    "start": 10.101,
+    "end": 10.971
+  },
+  {
+    "id": "w30",
+    "text": "organisateurs,",
+    "start": 11.064,
+    "end": 12.005
+  },
+  {
+    "id": "w31",
+    "text": "sponsors,",
+    "start": 12.074,
+    "end": 12.841
+  },
+  {
+    "id": "w32",
+    "text": "et",
+    "start": 13.003,
+    "end": 13.119
+  },
+  {
+    "id": "w33",
+    "text": "l'image",
+    "start": 13.166,
+    "end": 13.514
+  },
+  {
+    "id": "w34",
+    "text": "de",
+    "start": 13.537,
+    "end": 13.607
+  },
+  {
+    "id": "w35",
+    "text": "toute",
+    "start": 13.665,
+    "end": 13.851
+  },
+  {
+    "id": "w36",
+    "text": "la",
+    "start": 13.874,
+    "end": 13.932
+  },
+  {
+    "id": "w37",
+    "text": "discipline",
+    "start": 13.99,
+    "end": 14.524
+  },
+  {
+    "id": "w38",
+    "text": "peuvent",
+    "start": 14.559,
+    "end": 14.814
+  },
+  {
+    "id": "w39",
+    "text": "en",
+    "start": 14.884,
+    "end": 14.93
+  },
+  {
+    "id": "w40",
+    "text": "payer",
+    "start": 14.988,
+    "end": 15.209
+  },
+  {
+    "id": "w41",
+    "text": "le",
+    "start": 15.244,
+    "end": 15.314
+  },
+  {
+    "id": "w42",
+    "text": "prix.",
+    "start": 15.36,
+    "end": 15.882
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "w0",
+    "text": "Le",
+    "start": 0,
+    "end": 0.163
+  },
+  {
+    "id": "w1",
+    "text": "débat",
+    "start": 0.209,
+    "end": 0.488
+  },
+  {
+    "id": "w2",
+    "text": "est",
+    "start": 0.546,
+    "end": 0.627
+  },
+  {
+    "id": "w3",
+    "text": "ouvert.",
+    "start": 0.685,
+    "end": 1.3
+  }
+]

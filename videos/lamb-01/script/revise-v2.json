@@ -1,0 +1,66 @@
+{
+  "projet": "..",
+  "voix": "nicolas",
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "debut": 0.6,
+  "pause": 0.35,
+  "lignes": [
+    {
+      "id": "s1a",
+      "texte": "Au Sénégal, la lutte n'est pas qu'un sport. C'est une passion populaire, une culture, une industrie, qui mobilise des milliers de supporters et brasse des sommes considérables."
+    },
+    {
+      "id": "s1b",
+      "texte": "Mais une question revient avec insistance : le spectacle est-il en train de prendre le dessus sur le combat ?",
+      "pause_apres": 0.9
+    },
+    {
+      "id": "s2a",
+      "texte": "Dimanche 6 décembre 2026. Premier face-à-face entre Siteu et Sa Thiès, à moins d'un mois de leur combat royal, prévu le 3 janvier 2027."
+    },
+    {
+      "id": "s2b",
+      "texte": "Mais l'échange verbal dégénère. Les deux lutteurs en viennent aux mains, devant le public et les organisateurs. La cérémonie est interrompue. Les forces de l'ordre interviennent."
+    },
+    {
+      "id": "s2c",
+      "texte": "Les deux camps donnent des versions différentes de l'origine de l'incident. Les responsabilités doivent donc être examinées par les instances compétentes.",
+      "pause_apres": 0.9
+    },
+    {
+      "id": "s3a",
+      "texte": "Dès le lendemain, la Fédération sénégalaise de lutte suspend, jusqu'à nouvel ordre, toutes les cérémonies de face-à-face."
+    },
+    {
+      "id": "s3b",
+      "texte": "Une mesure déjà prise la saison précédente, pour prévenir les débordements. Siteu et Sa Thiès, eux, sont convoqués pour s'expliquer.",
+      "pause_apres": 0.9
+    },
+    {
+      "id": "s4a",
+      "texte": "Derrière cet incident, une question plus profonde. Les face-à-face sont devenus de véritables événements médiatiques."
+    },
+    {
+      "id": "s4b",
+      "texte": "Provocations, déclarations choc, rivalités : tout cela attire les caméras, enflamme les réseaux sociaux et fait la promotion des combats. Plus une affiche fait parler, plus elle attire le public."
+    },
+    {
+      "id": "s4c",
+      "texte": "Mais entre rivalité sportive et violence banalisée, il y a une frontière. Quand les confrontations débordent, supporters, organisateurs, sponsors, et l'image de toute la discipline peuvent en payer le prix.",
+      "pause_apres": 0.9
+    },
+    {
+      "id": "s5a",
+      "texte": "La lutte sénégalaise n'a pas besoin de perdre son caractère spectaculaire. Elle doit préserver ce qui fait sa grandeur : le combat, la technique, le courage, la tradition."
+    },
+    {
+      "id": "s5b",
+      "texte": "Alors, selon toi : les face-à-face sont-ils devenus indispensables à la promotion du Lamb, ou faut-il revoir leur organisation ?"
+    },
+    {
+      "id": "s5c",
+      "texte": "Le débat est ouvert."
+    }
+  ]
+}

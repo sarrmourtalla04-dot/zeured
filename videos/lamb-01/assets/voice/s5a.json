@@ -1,0 +1,27 @@
+{
+  "nom": "s5a",
+  "texte": "La lutte sénégalaise n'a pas besoin de perdre son caractère spectaculaire. Elle doit simplement préserver ce qui fait sa grandeur : le combat, la technique, le courage et la tradition.",
+  "duree": 9.874,
+  "caracteres": 184,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s5a.mp3",
+    "mots": "s5a.words.json",
+    "srt": "s5a.srt"
+  },
+  "empreinte": "f8b566a8e1abf06e",
+  "cree_le": "2026-12-09T16:54:58.355Z"
+}

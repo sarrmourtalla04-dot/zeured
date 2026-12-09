@@ -1,0 +1,27 @@
+{
+  "nom": "s3a",
+  "texte": "Dès le lendemain, la Fédération sénégalaise de lutte suspend, jusqu'à nouvel ordre, toutes les cérémonies promotionnelles de face-à-face.",
+  "duree": 7.053,
+  "caracteres": 137,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s3a.mp3",
+    "mots": "s3a.words.json",
+    "srt": "s3a.srt"
+  },
+  "empreinte": "20582249d49971be",
+  "cree_le": "2026-12-09T16:54:51.596Z"
+}

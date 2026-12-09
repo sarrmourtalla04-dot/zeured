@@ -1,0 +1,27 @@
+{
+  "nom": "s2c",
+  "texte": "Les deux camps ne donnent pas la même version de l'origine de l'incident. Les responsabilités doivent donc être examinées par les instances compétentes.",
+  "duree": 7.419,
+  "caracteres": 152,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s2c.mp3",
+    "mots": "s2c.words.json",
+    "srt": "s2c.srt"
+  },
+  "empreinte": "7ee3462cec9f3654",
+  "cree_le": "2026-12-09T16:54:50.611Z"
+}

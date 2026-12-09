@@ -1,0 +1,27 @@
+{
+  "nom": "s2a",
+  "texte": "Dimanche 6 décembre 2026. Le premier face-à-face entre Siteu et Sa Thiès doit lancer la dernière ligne droite avant leur combat royal, prévu le 3 janvier 2027.",
+  "duree": 9.744,
+  "caracteres": 159,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s2a.mp3",
+    "mots": "s2a.words.json",
+    "srt": "s2a.srt"
+  },
+  "empreinte": "55bbc00e0514fe7a",
+  "cree_le": "2026-12-09T16:54:48.407Z"
+}

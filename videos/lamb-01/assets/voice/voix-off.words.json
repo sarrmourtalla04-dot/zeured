@@ -1,0 +1,2214 @@
+[
+  {
+    "id": "w0",
+    "text": "Au",
+    "start": 0.6,
+    "end": 0.716,
+    "piste": "s1a"
+  },
+  {
+    "id": "w1",
+    "text": "Sénégal,",
+    "start": 0.763,
+    "end": 1.297,
+    "piste": "s1a"
+  },
+  {
+    "id": "w2",
+    "text": "la",
+    "start": 1.32,
+    "end": 1.401,
+    "piste": "s1a"
+  },
+  {
+    "id": "w3",
+    "text": "lutte",
+    "start": 1.459,
+    "end": 1.703,
+    "piste": "s1a"
+  },
+  {
+    "id": "w4",
+    "text": "n'est",
+    "start": 1.761,
+    "end": 1.9,
+    "piste": "s1a"
+  },
+  {
+    "id": "w5",
+    "text": "pas",
+    "start": 1.924,
+    "end": 2.063,
+    "piste": "s1a"
+  },
+  {
+    "id": "w6",
+    "text": "qu'un",
+    "start": 2.086,
+    "end": 2.225,
+    "piste": "s1a"
+  },
+  {
+    "id": "w7",
+    "text": "sport.",
+    "start": 2.26,
+    "end": 2.759,
+    "piste": "s1a"
+  },
+  {
+    "id": "w8",
+    "text": "C'est",
+    "start": 2.876,
+    "end": 3.061,
+    "piste": "s1a"
+  },
+  {
+    "id": "w9",
+    "text": "une",
+    "start": 3.143,
+    "end": 3.235,
+    "piste": "s1a"
+  },
+  {
+    "id": "w10",
+    "text": "passion",
+    "start": 3.259,
+    "end": 3.561,
+    "piste": "s1a"
+  },
+  {
+    "id": "w11",
+    "text": "populaire,",
+    "start": 3.607,
+    "end": 4.222,
+    "piste": "s1a"
+  },
+  {
+    "id": "w12",
+    "text": "une",
+    "start": 4.269,
+    "end": 4.431,
+    "piste": "s1a"
+  },
+  {
+    "id": "w13",
+    "text": "culture,",
+    "start": 4.455,
+    "end": 4.977,
+    "piste": "s1a"
+  },
+  {
+    "id": "w14",
+    "text": "une",
+    "start": 5.035,
+    "end": 5.209,
+    "piste": "s1a"
+  },
+  {
+    "id": "w15",
+    "text": "industrie,",
+    "start": 5.232,
+    "end": 5.824,
+    "piste": "s1a"
+  },
+  {
+    "id": "w16",
+    "text": "qui",
+    "start": 6.022,
+    "end": 6.138,
+    "piste": "s1a"
+  },
+  {
+    "id": "w17",
+    "text": "mobilise",
+    "start": 6.184,
+    "end": 6.626,
+    "piste": "s1a"
+  },
+  {
+    "id": "w18",
+    "text": "des",
+    "start": 6.66,
+    "end": 6.777,
+    "piste": "s1a"
+  },
+  {
+    "id": "w19",
+    "text": "milliers",
+    "start": 6.823,
+    "end": 7.16,
+    "piste": "s1a"
+  },
+  {
+    "id": "w20",
+    "text": "de",
+    "start": 7.183,
+    "end": 7.264,
+    "piste": "s1a"
+  },
+  {
+    "id": "w21",
+    "text": "supporters",
+    "start": 7.311,
+    "end": 7.961,
+    "piste": "s1a"
+  },
+  {
+    "id": "w22",
+    "text": "et",
+    "start": 7.984,
+    "end": 8.03,
+    "piste": "s1a"
+  },
+  {
+    "id": "w23",
+    "text": "brasse",
+    "start": 8.065,
+    "end": 8.39,
+    "piste": "s1a"
+  },
+  {
+    "id": "w24",
+    "text": "des",
+    "start": 8.425,
+    "end": 8.553,
+    "piste": "s1a"
+  },
+  {
+    "id": "w25",
+    "text": "sommes",
+    "start": 8.599,
+    "end": 8.878,
+    "piste": "s1a"
+  },
+  {
+    "id": "w26",
+    "text": "considérables.",
+    "start": 8.901,
+    "end": 9.888,
+    "piste": "s1a"
+  },
+  {
+    "id": "w27",
+    "text": "Mais",
+    "start": 10.276,
+    "end": 10.473,
+    "piste": "s1b"
+  },
+  {
+    "id": "w28",
+    "text": "une",
+    "start": 10.555,
+    "end": 10.636,
+    "piste": "s1b"
+  },
+  {
+    "id": "w29",
+    "text": "question",
+    "start": 10.659,
+    "end": 10.996,
+    "piste": "s1b"
+  },
+  {
+    "id": "w30",
+    "text": "revient",
+    "start": 11.065,
+    "end": 11.391,
+    "piste": "s1b"
+  },
+  {
+    "id": "w31",
+    "text": "avec",
+    "start": 11.449,
+    "end": 11.646,
+    "piste": "s1b"
+  },
+  {
+    "id": "w32",
+    "text": "insistance :",
+    "start": 11.716,
+    "end": 12.435,
+    "piste": "s1b"
+  },
+  {
+    "id": "w33",
+    "text": "le",
+    "start": 12.795,
+    "end": 12.888,
+    "piste": "s1b"
+  },
+  {
+    "id": "w34",
+    "text": "spectacle",
+    "start": 12.923,
+    "end": 13.434,
+    "piste": "s1b"
+  },
+  {
+    "id": "w35",
+    "text": "est-il",
+    "start": 13.457,
+    "end": 13.666,
+    "piste": "s1b"
+  },
+  {
+    "id": "w36",
+    "text": "en",
+    "start": 13.724,
+    "end": 13.782,
+    "piste": "s1b"
+  },
+  {
+    "id": "w37",
+    "text": "train",
+    "start": 13.829,
+    "end": 14.049,
+    "piste": "s1b"
+  },
+  {
+    "id": "w38",
+    "text": "de",
+    "start": 14.107,
+    "end": 14.189,
+    "piste": "s1b"
+  },
+  {
+    "id": "w39",
+    "text": "prendre",
+    "start": 14.247,
+    "end": 14.583,
+    "piste": "s1b"
+  },
+  {
+    "id": "w40",
+    "text": "le",
+    "start": 14.618,
+    "end": 14.699,
+    "piste": "s1b"
+  },
+  {
+    "id": "w41",
+    "text": "dessus",
+    "start": 14.757,
+    "end": 15.106,
+    "piste": "s1b"
+  },
+  {
+    "id": "w42",
+    "text": "sur",
+    "start": 15.129,
+    "end": 15.268,
+    "piste": "s1b"
+  },
+  {
+    "id": "w43",
+    "text": "le",
+    "start": 15.303,
+    "end": 15.373,
+    "piste": "s1b"
+  },
+  {
+    "id": "w44",
+    "text": "combat ?",
+    "start": 15.419,
+    "end": 16.035,
+    "piste": "s1b"
+  },
+  {
+    "id": "w45",
+    "text": "Dimanche",
+    "start": 16.975,
+    "end": 17.532,
+    "piste": "s2a"
+  },
+  {
+    "id": "w46",
+    "text": "6",
+    "start": 17.672,
+    "end": 17.811,
+    "piste": "s2a"
+  },
+  {
+    "id": "w47",
+    "text": "décembre",
+    "start": 17.881,
+    "end": 18.403,
+    "piste": "s2a"
+  },
+  {
+    "id": "w48",
+    "text": "2026.",
+    "start": 18.461,
+    "end": 19.251,
+    "piste": "s2a"
+  },
+  {
+    "id": "w49",
+    "text": "Le",
+    "start": 19.61,
+    "end": 19.738,
+    "piste": "s2a"
+  },
+  {
+    "id": "w50",
+    "text": "premier",
+    "start": 19.785,
+    "end": 20.052,
+    "piste": "s2a"
+  },
+  {
+    "id": "w51",
+    "text": "face-à-face",
+    "start": 20.086,
+    "end": 20.574,
+    "piste": "s2a"
+  },
+  {
+    "id": "w52",
+    "text": "entre",
+    "start": 20.597,
+    "end": 20.806,
+    "piste": "s2a"
+  },
+  {
+    "id": "w53",
+    "text": "Siteu",
+    "start": 20.841,
+    "end": 21.143,
+    "piste": "s2a"
+  },
+  {
+    "id": "w54",
+    "text": "et",
+    "start": 21.201,
+    "end": 21.247,
+    "piste": "s2a"
+  },
+  {
+    "id": "w55",
+    "text": "Sa",
+    "start": 21.282,
+    "end": 21.375,
+    "piste": "s2a"
+  },
+  {
+    "id": "w56",
+    "text": "Thiès",
+    "start": 21.445,
+    "end": 21.642,
+    "piste": "s2a"
+  },
+  {
+    "id": "w57",
+    "text": "doit",
+    "start": 21.7,
+    "end": 21.851,
+    "piste": "s2a"
+  },
+  {
+    "id": "w58",
+    "text": "lancer",
+    "start": 21.874,
+    "end": 22.118,
+    "piste": "s2a"
+  },
+  {
+    "id": "w59",
+    "text": "la",
+    "start": 22.153,
+    "end": 22.223,
+    "piste": "s2a"
+  },
+  {
+    "id": "w60",
+    "text": "dernière",
+    "start": 22.281,
+    "end": 22.606,
+    "piste": "s2a"
+  },
+  {
+    "id": "w61",
+    "text": "ligne",
+    "start": 22.629,
+    "end": 22.85,
+    "piste": "s2a"
+  },
+  {
+    "id": "w62",
+    "text": "droite",
+    "start": 22.884,
+    "end": 23.152,
+    "piste": "s2a"
+  },
+  {
+    "id": "w63",
+    "text": "avant",
+    "start": 23.21,
+    "end": 23.465,
+    "piste": "s2a"
+  },
+  {
+    "id": "w64",
+    "text": "leur",
+    "start": 23.488,
+    "end": 23.581,
+    "piste": "s2a"
+  },
+  {
+    "id": "w65",
+    "text": "combat",
+    "start": 23.628,
+    "end": 23.906,
+    "piste": "s2a"
+  },
+  {
+    "id": "w66",
+    "text": "royal,",
+    "start": 23.941,
+    "end": 24.51,
+    "piste": "s2a"
+  },
+  {
+    "id": "w67",
+    "text": "prévu",
+    "start": 24.707,
+    "end": 25.021,
+    "piste": "s2a"
+  },
+  {
+    "id": "w68",
+    "text": "le",
+    "start": 25.067,
+    "end": 25.125,
+    "piste": "s2a"
+  },
+  {
+    "id": "w69",
+    "text": "3",
+    "start": 25.218,
+    "end": 25.299,
+    "piste": "s2a"
+  },
+  {
+    "id": "w70",
+    "text": "janvier",
+    "start": 25.369,
+    "end": 25.682,
+    "piste": "s2a"
+  },
+  {
+    "id": "w71",
+    "text": "2027.",
+    "start": 25.752,
+    "end": 26.681,
+    "piste": "s2a"
+  },
+  {
+    "id": "w72",
+    "text": "Mais",
+    "start": 27.069,
+    "end": 27.243,
+    "piste": "s2b"
+  },
+  {
+    "id": "w73",
+    "text": "la",
+    "start": 27.266,
+    "end": 27.324,
+    "piste": "s2b"
+  },
+  {
+    "id": "w74",
+    "text": "confrontation",
+    "start": 27.382,
+    "end": 28.009,
+    "piste": "s2b"
+  },
+  {
+    "id": "w75",
+    "text": "verbale",
+    "start": 28.056,
+    "end": 28.532,
+    "piste": "s2b"
+  },
+  {
+    "id": "w76",
+    "text": "dégénère.",
+    "start": 28.567,
+    "end": 29.287,
+    "piste": "s2b"
+  },
+  {
+    "id": "w77",
+    "text": "Les",
+    "start": 29.519,
+    "end": 29.681,
+    "piste": "s2b"
+  },
+  {
+    "id": "w78",
+    "text": "deux",
+    "start": 29.716,
+    "end": 29.832,
+    "piste": "s2b"
+  },
+  {
+    "id": "w79",
+    "text": "lutteurs",
+    "start": 29.855,
+    "end": 30.297,
+    "piste": "s2b"
+  },
+  {
+    "id": "w80",
+    "text": "en",
+    "start": 30.32,
+    "end": 30.378,
+    "piste": "s2b"
+  },
+  {
+    "id": "w81",
+    "text": "viennent",
+    "start": 30.424,
+    "end": 30.703,
+    "piste": "s2b"
+  },
+  {
+    "id": "w82",
+    "text": "aux",
+    "start": 30.761,
+    "end": 30.831,
+    "piste": "s2b"
+  },
+  {
+    "id": "w83",
+    "text": "mains,",
+    "start": 30.865,
+    "end": 31.086,
+    "piste": "s2b"
+  },
+  {
+    "id": "w84",
+    "text": "devant",
+    "start": 31.202,
+    "end": 31.481,
+    "piste": "s2b"
+  },
+  {
+    "id": "w85",
+    "text": "les",
+    "start": 31.504,
+    "end": 31.597,
+    "piste": "s2b"
+  },
+  {
+    "id": "w86",
+    "text": "spectateurs",
+    "start": 31.62,
+    "end": 32.328,
+    "piste": "s2b"
+  },
+  {
+    "id": "w87",
+    "text": "et",
+    "start": 32.352,
+    "end": 32.456,
+    "piste": "s2b"
+  },
+  {
+    "id": "w88",
+    "text": "les",
+    "start": 32.491,
+    "end": 32.607,
+    "piste": "s2b"
+  },
+  {
+    "id": "w89",
+    "text": "organisateurs.",
+    "start": 32.677,
+    "end": 33.652,
+    "piste": "s2b"
+  },
+  {
+    "id": "w90",
+    "text": "La",
+    "start": 33.814,
+    "end": 33.93,
+    "piste": "s2b"
+  },
+  {
+    "id": "w91",
+    "text": "cérémonie",
+    "start": 33.977,
+    "end": 34.511,
+    "piste": "s2b"
+  },
+  {
+    "id": "w92",
+    "text": "est",
+    "start": 34.534,
+    "end": 34.615,
+    "piste": "s2b"
+  },
+  {
+    "id": "w93",
+    "text": "interrompue.",
+    "start": 34.674,
+    "end": 35.37,
+    "piste": "s2b"
+  },
+  {
+    "id": "w94",
+    "text": "Les",
+    "start": 35.567,
+    "end": 35.707,
+    "piste": "s2b"
+  },
+  {
+    "id": "w95",
+    "text": "forces",
+    "start": 35.765,
+    "end": 36.055,
+    "piste": "s2b"
+  },
+  {
+    "id": "w96",
+    "text": "de",
+    "start": 36.078,
+    "end": 36.16,
+    "piste": "s2b"
+  },
+  {
+    "id": "w97",
+    "text": "l'ordre",
+    "start": 36.218,
+    "end": 36.52,
+    "piste": "s2b"
+  },
+  {
+    "id": "w98",
+    "text": "interviennent.",
+    "start": 36.554,
+    "end": 37.518,
+    "piste": "s2b"
+  },
+  {
+    "id": "w99",
+    "text": "Les",
+    "start": 37.894,
+    "end": 38.08,
+    "piste": "s2c"
+  },
+  {
+    "id": "w100",
+    "text": "deux",
+    "start": 38.115,
+    "end": 38.266,
+    "piste": "s2c"
+  },
+  {
+    "id": "w101",
+    "text": "camps",
+    "start": 38.3,
+    "end": 38.521,
+    "piste": "s2c"
+  },
+  {
+    "id": "w102",
+    "text": "ne",
+    "start": 38.544,
+    "end": 38.625,
+    "piste": "s2c"
+  },
+  {
+    "id": "w103",
+    "text": "donnent",
+    "start": 38.683,
+    "end": 38.927,
+    "piste": "s2c"
+  },
+  {
+    "id": "w104",
+    "text": "pas",
+    "start": 38.951,
+    "end": 39.09,
+    "piste": "s2c"
+  },
+  {
+    "id": "w105",
+    "text": "la",
+    "start": 39.125,
+    "end": 39.183,
+    "piste": "s2c"
+  },
+  {
+    "id": "w106",
+    "text": "même",
+    "start": 39.241,
+    "end": 39.403,
+    "piste": "s2c"
+  },
+  {
+    "id": "w107",
+    "text": "version",
+    "start": 39.427,
+    "end": 39.786,
+    "piste": "s2c"
+  },
+  {
+    "id": "w108",
+    "text": "de",
+    "start": 39.833,
+    "end": 39.891,
+    "piste": "s2c"
+  },
+  {
+    "id": "w109",
+    "text": "l'origine",
+    "start": 39.937,
+    "end": 40.32,
+    "piste": "s2c"
+  },
+  {
+    "id": "w110",
+    "text": "de",
+    "start": 40.344,
+    "end": 40.402,
+    "piste": "s2c"
+  },
+  {
+    "id": "w111",
+    "text": "l'incident.",
+    "start": 40.448,
+    "end": 41.04,
+    "piste": "s2c"
+  },
+  {
+    "id": "w112",
+    "text": "Les",
+    "start": 41.4,
+    "end": 41.528,
+    "piste": "s2c"
+  },
+  {
+    "id": "w113",
+    "text": "responsabilités",
+    "start": 41.574,
+    "end": 42.399,
+    "piste": "s2c"
+  },
+  {
+    "id": "w114",
+    "text": "doivent",
+    "start": 42.422,
+    "end": 42.654,
+    "piste": "s2c"
+  },
+  {
+    "id": "w115",
+    "text": "donc",
+    "start": 42.677,
+    "end": 42.898,
+    "piste": "s2c"
+  },
+  {
+    "id": "w116",
+    "text": "être",
+    "start": 42.968,
+    "end": 43.118,
+    "piste": "s2c"
+  },
+  {
+    "id": "w117",
+    "text": "examinées",
+    "start": 43.142,
+    "end": 43.653,
+    "piste": "s2c"
+  },
+  {
+    "id": "w118",
+    "text": "par",
+    "start": 43.676,
+    "end": 43.792,
+    "piste": "s2c"
+  },
+  {
+    "id": "w119",
+    "text": "les",
+    "start": 43.827,
+    "end": 43.954,
+    "piste": "s2c"
+  },
+  {
+    "id": "w120",
+    "text": "instances",
+    "start": 44.012,
+    "end": 44.372,
+    "piste": "s2c"
+  },
+  {
+    "id": "w121",
+    "text": "compétentes.",
+    "start": 44.396,
+    "end": 45.278,
+    "piste": "s2c"
+  },
+  {
+    "id": "w122",
+    "text": "Dès",
+    "start": 46.213,
+    "end": 46.399,
+    "piste": "s3a"
+  },
+  {
+    "id": "w123",
+    "text": "le",
+    "start": 46.434,
+    "end": 46.503,
+    "piste": "s3a"
+  },
+  {
+    "id": "w124",
+    "text": "lendemain,",
+    "start": 46.561,
+    "end": 47.049,
+    "piste": "s3a"
+  },
+  {
+    "id": "w125",
+    "text": "la",
+    "start": 47.107,
+    "end": 47.2,
+    "piste": "s3a"
+  },
+  {
+    "id": "w126",
+    "text": "Fédération",
+    "start": 47.258,
+    "end": 47.78,
+    "piste": "s3a"
+  },
+  {
+    "id": "w127",
+    "text": "sénégalaise",
+    "start": 47.827,
+    "end": 48.349,
+    "piste": "s3a"
+  },
+  {
+    "id": "w128",
+    "text": "de",
+    "start": 48.384,
+    "end": 48.465,
+    "piste": "s3a"
+  },
+  {
+    "id": "w129",
+    "text": "lutte",
+    "start": 48.512,
+    "end": 48.721,
+    "piste": "s3a"
+  },
+  {
+    "id": "w130",
+    "text": "suspend,",
+    "start": 48.767,
+    "end": 49.348,
+    "piste": "s3a"
+  },
+  {
+    "id": "w131",
+    "text": "jusqu'à",
+    "start": 49.464,
+    "end": 49.766,
+    "piste": "s3a"
+  },
+  {
+    "id": "w132",
+    "text": "nouvel",
+    "start": 49.8,
+    "end": 50.056,
+    "piste": "s3a"
+  },
+  {
+    "id": "w133",
+    "text": "ordre,",
+    "start": 50.126,
+    "end": 50.439,
+    "piste": "s3a"
+  },
+  {
+    "id": "w134",
+    "text": "toutes",
+    "start": 50.555,
+    "end": 50.787,
+    "piste": "s3a"
+  },
+  {
+    "id": "w135",
+    "text": "les",
+    "start": 50.811,
+    "end": 50.903,
+    "piste": "s3a"
+  },
+  {
+    "id": "w136",
+    "text": "cérémonies",
+    "start": 50.927,
+    "end": 51.449,
+    "piste": "s3a"
+  },
+  {
+    "id": "w137",
+    "text": "promotionnelles",
+    "start": 51.484,
+    "end": 52.157,
+    "piste": "s3a"
+  },
+  {
+    "id": "w138",
+    "text": "de",
+    "start": 52.181,
+    "end": 52.25,
+    "piste": "s3a"
+  },
+  {
+    "id": "w139",
+    "text": "face-à-face.",
+    "start": 52.308,
+    "end": 53.225,
+    "piste": "s3a"
+  },
+  {
+    "id": "w140",
+    "text": "Et",
+    "start": 53.616,
+    "end": 53.744,
+    "piste": "s3b"
+  },
+  {
+    "id": "w141",
+    "text": "ce",
+    "start": 53.767,
+    "end": 53.837,
+    "piste": "s3b"
+  },
+  {
+    "id": "w142",
+    "text": "n'est",
+    "start": 53.895,
+    "end": 54.022,
+    "piste": "s3b"
+  },
+  {
+    "id": "w143",
+    "text": "pas",
+    "start": 54.057,
+    "end": 54.231,
+    "piste": "s3b"
+  },
+  {
+    "id": "w144",
+    "text": "une",
+    "start": 54.324,
+    "end": 54.417,
+    "piste": "s3b"
+  },
+  {
+    "id": "w145",
+    "text": "première :",
+    "start": 54.44,
+    "end": 55.067,
+    "piste": "s3b"
+  },
+  {
+    "id": "w146",
+    "text": "une",
+    "start": 55.23,
+    "end": 55.369,
+    "piste": "s3b"
+  },
+  {
+    "id": "w147",
+    "text": "mesure",
+    "start": 55.392,
+    "end": 55.729,
+    "piste": "s3b"
+  },
+  {
+    "id": "w148",
+    "text": "similaire",
+    "start": 55.752,
+    "end": 56.31,
+    "piste": "s3b"
+  },
+  {
+    "id": "w149",
+    "text": "avait",
+    "start": 56.379,
+    "end": 56.623,
+    "piste": "s3b"
+  },
+  {
+    "id": "w150",
+    "text": "déjà",
+    "start": 56.646,
+    "end": 56.878,
+    "piste": "s3b"
+  },
+  {
+    "id": "w151",
+    "text": "été",
+    "start": 56.925,
+    "end": 57.076,
+    "piste": "s3b"
+  },
+  {
+    "id": "w152",
+    "text": "prise",
+    "start": 57.134,
+    "end": 57.378,
+    "piste": "s3b"
+  },
+  {
+    "id": "w153",
+    "text": "la",
+    "start": 57.401,
+    "end": 57.482,
+    "piste": "s3b"
+  },
+  {
+    "id": "w154",
+    "text": "saison",
+    "start": 57.54,
+    "end": 57.784,
+    "piste": "s3b"
+  },
+  {
+    "id": "w155",
+    "text": "précédente,",
+    "start": 57.83,
+    "end": 58.469,
+    "piste": "s3b"
+  },
+  {
+    "id": "w156",
+    "text": "pour",
+    "start": 58.608,
+    "end": 58.771,
+    "piste": "s3b"
+  },
+  {
+    "id": "w157",
+    "text": "prévenir",
+    "start": 58.806,
+    "end": 59.212,
+    "piste": "s3b"
+  },
+  {
+    "id": "w158",
+    "text": "les",
+    "start": 59.258,
+    "end": 59.34,
+    "piste": "s3b"
+  },
+  {
+    "id": "w159",
+    "text": "débordements.",
+    "start": 59.375,
+    "end": 60.048,
+    "piste": "s3b"
+  },
+  {
+    "id": "w160",
+    "text": "Siteu",
+    "start": 60.408,
+    "end": 60.837,
+    "piste": "s3b"
+  },
+  {
+    "id": "w161",
+    "text": "et",
+    "start": 60.954,
+    "end": 61.058,
+    "piste": "s3b"
+  },
+  {
+    "id": "w162",
+    "text": "Sa",
+    "start": 61.093,
+    "end": 61.209,
+    "piste": "s3b"
+  },
+  {
+    "id": "w163",
+    "text": "Thiès",
+    "start": 61.29,
+    "end": 61.511,
+    "piste": "s3b"
+  },
+  {
+    "id": "w164",
+    "text": "sont",
+    "start": 61.673,
+    "end": 61.894,
+    "piste": "s3b"
+  },
+  {
+    "id": "w165",
+    "text": "également",
+    "start": 61.952,
+    "end": 62.312,
+    "piste": "s3b"
+  },
+  {
+    "id": "w166",
+    "text": "convoqués",
+    "start": 62.347,
+    "end": 62.811,
+    "piste": "s3b"
+  },
+  {
+    "id": "w167",
+    "text": "pour",
+    "start": 62.834,
+    "end": 62.962,
+    "piste": "s3b"
+  },
+  {
+    "id": "w168",
+    "text": "s'expliquer.",
+    "start": 62.997,
+    "end": 63.833,
+    "piste": "s3b"
+  },
+  {
+    "id": "w169",
+    "text": "Mais",
+    "start": 64.782,
+    "end": 65.014,
+    "piste": "s4a"
+  },
+  {
+    "id": "w170",
+    "text": "derrière",
+    "start": 65.13,
+    "end": 65.502,
+    "piste": "s4a"
+  },
+  {
+    "id": "w171",
+    "text": "cet",
+    "start": 65.525,
+    "end": 65.664,
+    "piste": "s4a"
+  },
+  {
+    "id": "w172",
+    "text": "incident",
+    "start": 65.722,
+    "end": 66.106,
+    "piste": "s4a"
+  },
+  {
+    "id": "w173",
+    "text": "se",
+    "start": 66.14,
+    "end": 66.222,
+    "piste": "s4a"
+  },
+  {
+    "id": "w174",
+    "text": "pose",
+    "start": 66.28,
+    "end": 66.5,
+    "piste": "s4a"
+  },
+  {
+    "id": "w175",
+    "text": "une",
+    "start": 66.535,
+    "end": 66.628,
+    "piste": "s4a"
+  },
+  {
+    "id": "w176",
+    "text": "question",
+    "start": 66.651,
+    "end": 66.988,
+    "piste": "s4a"
+  },
+  {
+    "id": "w177",
+    "text": "plus",
+    "start": 67.034,
+    "end": 67.174,
+    "piste": "s4a"
+  },
+  {
+    "id": "w178",
+    "text": "profonde.",
+    "start": 67.197,
+    "end": 67.789,
+    "piste": "s4a"
+  },
+  {
+    "id": "w179",
+    "text": "Les",
+    "start": 68.102,
+    "end": 68.242,
+    "piste": "s4a"
+  },
+  {
+    "id": "w180",
+    "text": "face-à-face",
+    "start": 68.277,
+    "end": 68.845,
+    "piste": "s4a"
+  },
+  {
+    "id": "w181",
+    "text": "sont",
+    "start": 68.869,
+    "end": 69.02,
+    "piste": "s4a"
+  },
+  {
+    "id": "w182",
+    "text": "devenus",
+    "start": 69.043,
+    "end": 69.38,
+    "piste": "s4a"
+  },
+  {
+    "id": "w183",
+    "text": "de",
+    "start": 69.403,
+    "end": 69.472,
+    "piste": "s4a"
+  },
+  {
+    "id": "w184",
+    "text": "véritables",
+    "start": 69.519,
+    "end": 70.065,
+    "piste": "s4a"
+  },
+  {
+    "id": "w185",
+    "text": "événements",
+    "start": 70.123,
+    "end": 70.506,
+    "piste": "s4a"
+  },
+  {
+    "id": "w186",
+    "text": "médiatiques.",
+    "start": 70.529,
+    "end": 71.376,
+    "piste": "s4a"
+  },
+  {
+    "id": "w187",
+    "text": "Provocations,",
+    "start": 71.767,
+    "end": 72.545,
+    "piste": "s4b"
+  },
+  {
+    "id": "w188",
+    "text": "déclarations",
+    "start": 72.568,
+    "end": 73.16,
+    "piste": "s4b"
+  },
+  {
+    "id": "w189",
+    "text": "choc,",
+    "start": 73.183,
+    "end": 73.578,
+    "piste": "s4b"
+  },
+  {
+    "id": "w190",
+    "text": "rivalités :",
+    "start": 73.648,
+    "end": 74.368,
+    "piste": "s4b"
+  },
+  {
+    "id": "w191",
+    "text": "tout",
+    "start": 74.53,
+    "end": 74.704,
+    "piste": "s4b"
+  },
+  {
+    "id": "w192",
+    "text": "cela",
+    "start": 74.728,
+    "end": 74.96,
+    "piste": "s4b"
+  },
+  {
+    "id": "w193",
+    "text": "attire",
+    "start": 75.018,
+    "end": 75.262,
+    "piste": "s4b"
+  },
+  {
+    "id": "w194",
+    "text": "les",
+    "start": 75.285,
+    "end": 75.366,
+    "piste": "s4b"
+  },
+  {
+    "id": "w195",
+    "text": "caméras,",
+    "start": 75.389,
+    "end": 75.935,
+    "piste": "s4b"
+  },
+  {
+    "id": "w196",
+    "text": "enflamme",
+    "start": 75.958,
+    "end": 76.434,
+    "piste": "s4b"
+  },
+  {
+    "id": "w197",
+    "text": "les",
+    "start": 76.457,
+    "end": 76.539,
+    "piste": "s4b"
+  },
+  {
+    "id": "w198",
+    "text": "réseaux",
+    "start": 76.597,
+    "end": 76.864,
+    "piste": "s4b"
+  },
+  {
+    "id": "w199",
+    "text": "sociaux",
+    "start": 76.887,
+    "end": 77.328,
+    "piste": "s4b"
+  },
+  {
+    "id": "w200",
+    "text": "et",
+    "start": 77.56,
+    "end": 77.688,
+    "piste": "s4b"
+  },
+  {
+    "id": "w201",
+    "text": "fait",
+    "start": 77.735,
+    "end": 77.839,
+    "piste": "s4b"
+  },
+  {
+    "id": "w202",
+    "text": "la",
+    "start": 77.862,
+    "end": 77.92,
+    "piste": "s4b"
+  },
+  {
+    "id": "w203",
+    "text": "promotion",
+    "start": 77.978,
+    "end": 78.42,
+    "piste": "s4b"
+  },
+  {
+    "id": "w204",
+    "text": "des",
+    "start": 78.466,
+    "end": 78.547,
+    "piste": "s4b"
+  },
+  {
+    "id": "w205",
+    "text": "combats.",
+    "start": 78.57,
+    "end": 79.012,
+    "piste": "s4b"
+  },
+  {
+    "id": "w206",
+    "text": "C'est",
+    "start": 79.151,
+    "end": 79.337,
+    "piste": "s4b"
+  },
+  {
+    "id": "w207",
+    "text": "aussi",
+    "start": 79.395,
+    "end": 79.581,
+    "piste": "s4b"
+  },
+  {
+    "id": "w208",
+    "text": "une",
+    "start": 79.639,
+    "end": 79.743,
+    "piste": "s4b"
+  },
+  {
+    "id": "w209",
+    "text": "réalité",
+    "start": 79.778,
+    "end": 80.161,
+    "piste": "s4b"
+  },
+  {
+    "id": "w210",
+    "text": "commerciale :",
+    "start": 80.207,
+    "end": 80.95,
+    "piste": "s4b"
+  },
+  {
+    "id": "w211",
+    "text": "plus",
+    "start": 81.148,
+    "end": 81.334,
+    "piste": "s4b"
+  },
+  {
+    "id": "w212",
+    "text": "une",
+    "start": 81.415,
+    "end": 81.508,
+    "piste": "s4b"
+  },
+  {
+    "id": "w213",
+    "text": "affiche",
+    "start": 81.531,
+    "end": 81.856,
+    "piste": "s4b"
+  },
+  {
+    "id": "w214",
+    "text": "fait",
+    "start": 81.891,
+    "end": 82.007,
+    "piste": "s4b"
+  },
+  {
+    "id": "w215",
+    "text": "parler,",
+    "start": 82.03,
+    "end": 82.437,
+    "piste": "s4b"
+  },
+  {
+    "id": "w216",
+    "text": "plus",
+    "start": 82.518,
+    "end": 82.727,
+    "piste": "s4b"
+  },
+  {
+    "id": "w217",
+    "text": "elle",
+    "start": 82.785,
+    "end": 82.889,
+    "piste": "s4b"
+  },
+  {
+    "id": "w218",
+    "text": "attire",
+    "start": 82.913,
+    "end": 83.145,
+    "piste": "s4b"
+  },
+  {
+    "id": "w219",
+    "text": "le",
+    "start": 83.168,
+    "end": 83.226,
+    "piste": "s4b"
+  },
+  {
+    "id": "w220",
+    "text": "public.",
+    "start": 83.272,
+    "end": 83.934,
+    "piste": "s4b"
+  },
+  {
+    "id": "w221",
+    "text": "Mais",
+    "start": 84.316,
+    "end": 84.583,
+    "piste": "s4c"
+  },
+  {
+    "id": "w222",
+    "text": "il",
+    "start": 84.641,
+    "end": 84.792,
+    "piste": "s4c"
+  },
+  {
+    "id": "w223",
+    "text": "existe",
+    "start": 84.862,
+    "end": 85.198,
+    "piste": "s4c"
+  },
+  {
+    "id": "w224",
+    "text": "une",
+    "start": 85.233,
+    "end": 85.314,
+    "piste": "s4c"
+  },
+  {
+    "id": "w225",
+    "text": "frontière",
+    "start": 85.349,
+    "end": 85.86,
+    "piste": "s4c"
+  },
+  {
+    "id": "w226",
+    "text": "entre",
+    "start": 85.883,
+    "end": 86.104,
+    "piste": "s4c"
+  },
+  {
+    "id": "w227",
+    "text": "créer",
+    "start": 86.139,
+    "end": 86.475,
+    "piste": "s4c"
+  },
+  {
+    "id": "w228",
+    "text": "une",
+    "start": 86.557,
+    "end": 86.673,
+    "piste": "s4c"
+  },
+  {
+    "id": "w229",
+    "text": "rivalité",
+    "start": 86.719,
+    "end": 87.16,
+    "piste": "s4c"
+  },
+  {
+    "id": "w230",
+    "text": "sportive",
+    "start": 87.195,
+    "end": 87.764,
+    "piste": "s4c"
+  },
+  {
+    "id": "w231",
+    "text": "et",
+    "start": 88.031,
+    "end": 88.205,
+    "piste": "s4c"
+  },
+  {
+    "id": "w232",
+    "text": "banaliser",
+    "start": 88.252,
+    "end": 88.763,
+    "piste": "s4c"
+  },
+  {
+    "id": "w233",
+    "text": "la",
+    "start": 88.786,
+    "end": 88.844,
+    "piste": "s4c"
+  },
+  {
+    "id": "w234",
+    "text": "violence.",
+    "start": 88.902,
+    "end": 89.482,
+    "piste": "s4c"
+  },
+  {
+    "id": "w235",
+    "text": "Car",
+    "start": 89.842,
+    "end": 90.04,
+    "piste": "s4c"
+  },
+  {
+    "id": "w236",
+    "text": "quand",
+    "start": 90.086,
+    "end": 90.225,
+    "piste": "s4c"
+  },
+  {
+    "id": "w237",
+    "text": "les",
+    "start": 90.249,
+    "end": 90.33,
+    "piste": "s4c"
+  },
+  {
+    "id": "w238",
+    "text": "confrontations",
+    "start": 90.353,
+    "end": 90.992,
+    "piste": "s4c"
+  },
+  {
+    "id": "w239",
+    "text": "débordent,",
+    "start": 91.015,
+    "end": 91.607,
+    "piste": "s4c"
+  },
+  {
+    "id": "w240",
+    "text": "ce",
+    "start": 91.839,
+    "end": 91.932,
+    "piste": "s4c"
+  },
+  {
+    "id": "w241",
+    "text": "ne",
+    "start": 91.979,
+    "end": 92.025,
+    "piste": "s4c"
+  },
+  {
+    "id": "w242",
+    "text": "sont",
+    "start": 92.048,
+    "end": 92.188,
+    "piste": "s4c"
+  },
+  {
+    "id": "w243",
+    "text": "pas",
+    "start": 92.211,
+    "end": 92.35,
+    "piste": "s4c"
+  },
+  {
+    "id": "w244",
+    "text": "seulement",
+    "start": 92.373,
+    "end": 92.687,
+    "piste": "s4c"
+  },
+  {
+    "id": "w245",
+    "text": "les",
+    "start": 92.722,
+    "end": 92.814,
+    "piste": "s4c"
+  },
+  {
+    "id": "w246",
+    "text": "lutteurs",
+    "start": 92.849,
+    "end": 93.302,
+    "piste": "s4c"
+  },
+  {
+    "id": "w247",
+    "text": "qui",
+    "start": 93.325,
+    "end": 93.43,
+    "piste": "s4c"
+  },
+  {
+    "id": "w248",
+    "text": "sont",
+    "start": 93.476,
+    "end": 93.616,
+    "piste": "s4c"
+  },
+  {
+    "id": "w249",
+    "text": "concernés.",
+    "start": 93.639,
+    "end": 94.254,
+    "piste": "s4c"
+  },
+  {
+    "id": "w250",
+    "text": "Supporters,",
+    "start": 94.417,
+    "end": 95.287,
+    "piste": "s4c"
+  },
+  {
+    "id": "w251",
+    "text": "organisateurs,",
+    "start": 95.38,
+    "end": 96.321,
+    "piste": "s4c"
+  },
+  {
+    "id": "w252",
+    "text": "sponsors,",
+    "start": 96.39,
+    "end": 97.157,
+    "piste": "s4c"
+  },
+  {
+    "id": "w253",
+    "text": "et",
+    "start": 97.319,
+    "end": 97.435,
+    "piste": "s4c"
+  },
+  {
+    "id": "w254",
+    "text": "l'image",
+    "start": 97.482,
+    "end": 97.83,
+    "piste": "s4c"
+  },
+  {
+    "id": "w255",
+    "text": "de",
+    "start": 97.853,
+    "end": 97.923,
+    "piste": "s4c"
+  },
+  {
+    "id": "w256",
+    "text": "toute",
+    "start": 97.981,
+    "end": 98.167,
+    "piste": "s4c"
+  },
+  {
+    "id": "w257",
+    "text": "la",
+    "start": 98.19,
+    "end": 98.248,
+    "piste": "s4c"
+  },
+  {
+    "id": "w258",
+    "text": "discipline",
+    "start": 98.306,
+    "end": 98.84,
+    "piste": "s4c"
+  },
+  {
+    "id": "w259",
+    "text": "peuvent",
+    "start": 98.875,
+    "end": 99.13,
+    "piste": "s4c"
+  },
+  {
+    "id": "w260",
+    "text": "en",
+    "start": 99.2,
+    "end": 99.246,
+    "piste": "s4c"
+  },
+  {
+    "id": "w261",
+    "text": "payer",
+    "start": 99.304,
+    "end": 99.525,
+    "piste": "s4c"
+  },
+  {
+    "id": "w262",
+    "text": "le",
+    "start": 99.56,
+    "end": 99.63,
+    "piste": "s4c"
+  },
+  {
+    "id": "w263",
+    "text": "prix.",
+    "start": 99.676,
+    "end": 100.198,
+    "piste": "s4c"
+  },
+  {
+    "id": "w264",
+    "text": "La",
+    "start": 101.125,
+    "end": 101.288,
+    "piste": "s5a"
+  },
+  {
+    "id": "w265",
+    "text": "lutte",
+    "start": 101.334,
+    "end": 101.531,
+    "piste": "s5a"
+  },
+  {
+    "id": "w266",
+    "text": "sénégalaise",
+    "start": 101.566,
+    "end": 102.158,
+    "piste": "s5a"
+  },
+  {
+    "id": "w267",
+    "text": "n'a",
+    "start": 102.193,
+    "end": 102.286,
+    "piste": "s5a"
+  },
+  {
+    "id": "w268",
+    "text": "pas",
+    "start": 102.344,
+    "end": 102.46,
+    "piste": "s5a"
+  },
+  {
+    "id": "w269",
+    "text": "besoin",
+    "start": 102.495,
+    "end": 102.785,
+    "piste": "s5a"
+  },
+  {
+    "id": "w270",
+    "text": "de",
+    "start": 102.832,
+    "end": 102.901,
+    "piste": "s5a"
+  },
+  {
+    "id": "w271",
+    "text": "perdre",
+    "start": 102.959,
+    "end": 103.296,
+    "piste": "s5a"
+  },
+  {
+    "id": "w272",
+    "text": "son",
+    "start": 103.331,
+    "end": 103.459,
+    "piste": "s5a"
+  },
+  {
+    "id": "w273",
+    "text": "caractère",
+    "start": 103.505,
+    "end": 103.969,
+    "piste": "s5a"
+  },
+  {
+    "id": "w274",
+    "text": "spectaculaire.",
+    "start": 103.993,
+    "end": 104.875,
+    "piste": "s5a"
+  },
+  {
+    "id": "w275",
+    "text": "Elle",
+    "start": 105.188,
+    "end": 105.351,
+    "piste": "s5a"
+  },
+  {
+    "id": "w276",
+    "text": "doit",
+    "start": 105.374,
+    "end": 105.548,
+    "piste": "s5a"
+  },
+  {
+    "id": "w277",
+    "text": "simplement",
+    "start": 105.583,
+    "end": 106.036,
+    "piste": "s5a"
+  },
+  {
+    "id": "w278",
+    "text": "préserver",
+    "start": 106.071,
+    "end": 106.57,
+    "piste": "s5a"
+  },
+  {
+    "id": "w279",
+    "text": "ce",
+    "start": 106.605,
+    "end": 106.686,
+    "piste": "s5a"
+  },
+  {
+    "id": "w280",
+    "text": "qui",
+    "start": 106.744,
+    "end": 106.825,
+    "piste": "s5a"
+  },
+  {
+    "id": "w281",
+    "text": "fait",
+    "start": 106.895,
+    "end": 107.023,
+    "piste": "s5a"
+  },
+  {
+    "id": "w282",
+    "text": "sa",
+    "start": 107.046,
+    "end": 107.151,
+    "piste": "s5a"
+  },
+  {
+    "id": "w283",
+    "text": "grandeur :",
+    "start": 107.209,
+    "end": 107.801,
+    "piste": "s5a"
+  },
+  {
+    "id": "w284",
+    "text": "le",
+    "start": 107.917,
+    "end": 108.021,
+    "piste": "s5a"
+  },
+  {
+    "id": "w285",
+    "text": "combat,",
+    "start": 108.068,
+    "end": 108.521,
+    "piste": "s5a"
+  },
+  {
+    "id": "w286",
+    "text": "la",
+    "start": 108.567,
+    "end": 108.648,
+    "piste": "s5a"
+  },
+  {
+    "id": "w287",
+    "text": "technique,",
+    "start": 108.706,
+    "end": 109.217,
+    "piste": "s5a"
+  },
+  {
+    "id": "w288",
+    "text": "le",
+    "start": 109.275,
+    "end": 109.356,
+    "piste": "s5a"
+  },
+  {
+    "id": "w289",
+    "text": "courage",
+    "start": 109.403,
+    "end": 109.891,
+    "piste": "s5a"
+  },
+  {
+    "id": "w290",
+    "text": "et",
+    "start": 109.937,
+    "end": 110.018,
+    "piste": "s5a"
+  },
+  {
+    "id": "w291",
+    "text": "la",
+    "start": 110.053,
+    "end": 110.111,
+    "piste": "s5a"
+  },
+  {
+    "id": "w292",
+    "text": "tradition.",
+    "start": 110.158,
+    "end": 110.97,
+    "piste": "s5a"
+  },
+  {
+    "id": "w293",
+    "text": "Alors,",
+    "start": 111.349,
+    "end": 111.871,
+    "piste": "s5b"
+  },
+  {
+    "id": "w294",
+    "text": "selon",
+    "start": 112.034,
+    "end": 112.324,
+    "piste": "s5b"
+  },
+  {
+    "id": "w295",
+    "text": "toi :",
+    "start": 112.382,
+    "end": 112.742,
+    "piste": "s5b"
+  },
+  {
+    "id": "w296",
+    "text": "les",
+    "start": 112.905,
+    "end": 113.021,
+    "piste": "s5b"
+  },
+  {
+    "id": "w297",
+    "text": "face-à-face",
+    "start": 113.056,
+    "end": 113.601,
+    "piste": "s5b"
+  },
+  {
+    "id": "w298",
+    "text": "sont-ils",
+    "start": 113.625,
+    "end": 113.984,
+    "piste": "s5b"
+  },
+  {
+    "id": "w299",
+    "text": "devenus",
+    "start": 114.008,
+    "end": 114.344,
+    "piste": "s5b"
+  },
+  {
+    "id": "w300",
+    "text": "indispensables",
+    "start": 114.368,
+    "end": 115.145,
+    "piste": "s5b"
+  },
+  {
+    "id": "w301",
+    "text": "à",
+    "start": 115.192,
+    "end": 115.215,
+    "piste": "s5b"
+  },
+  {
+    "id": "w302",
+    "text": "la",
+    "start": 115.238,
+    "end": 115.296,
+    "piste": "s5b"
+  },
+  {
+    "id": "w303",
+    "text": "promotion",
+    "start": 115.354,
+    "end": 115.807,
+    "piste": "s5b"
+  },
+  {
+    "id": "w304",
+    "text": "du",
+    "start": 115.854,
+    "end": 115.935,
+    "piste": "s5b"
+  },
+  {
+    "id": "w305",
+    "text": "Lamb,",
+    "start": 115.993,
+    "end": 116.353,
+    "piste": "s5b"
+  },
+  {
+    "id": "w306",
+    "text": "ou",
+    "start": 116.492,
+    "end": 116.585,
+    "piste": "s5b"
+  },
+  {
+    "id": "w307",
+    "text": "faut-il",
+    "start": 116.643,
+    "end": 116.91,
+    "piste": "s5b"
+  },
+  {
+    "id": "w308",
+    "text": "revoir",
+    "start": 116.991,
+    "end": 117.27,
+    "piste": "s5b"
+  },
+  {
+    "id": "w309",
+    "text": "complètement",
+    "start": 117.328,
+    "end": 117.839,
+    "piste": "s5b"
+  },
+  {
+    "id": "w310",
+    "text": "leur",
+    "start": 117.874,
+    "end": 117.99,
+    "piste": "s5b"
+  },
+  {
+    "id": "w311",
+    "text": "organisation ?",
+    "start": 118.036,
+    "end": 119.058,
+    "piste": "s5b"
+  },
+  {
+    "id": "w312",
+    "text": "Le",
+    "start": 119.457,
+    "end": 119.62,
+    "piste": "s5c"
+  },
+  {
+    "id": "w313",
+    "text": "débat",
+    "start": 119.666,
+    "end": 119.945,
+    "piste": "s5c"
+  },
+  {
+    "id": "w314",
+    "text": "est",
+    "start": 120.003,
+    "end": 120.084,
+    "piste": "s5c"
+  },
+  {
+    "id": "w315",
+    "text": "ouvert.",
+    "start": 120.142,
+    "end": 120.757,
+    "piste": "s5c"
+  }
+]

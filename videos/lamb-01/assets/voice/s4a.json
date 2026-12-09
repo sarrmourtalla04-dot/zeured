@@ -1,0 +1,27 @@
+{
+  "nom": "s4a",
+  "texte": "Mais derrière cet incident se pose une question plus profonde. Les face-à-face sont devenus de véritables événements médiatiques.",
+  "duree": 6.635,
+  "caracteres": 129,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s4a.mp3",
+    "mots": "s4a.words.json",
+    "srt": "s4a.srt"
+  },
+  "empreinte": "05feea8b036271ef",
+  "cree_le": "2026-12-09T16:54:53.932Z"
+}

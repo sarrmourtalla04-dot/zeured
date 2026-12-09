@@ -1,0 +1,151 @@
+{
+  "genere_par": "scripts/voix-off.mjs",
+  "duree_totale": 120.789,
+  "pistes": [
+    {
+      "id": "s1a",
+      "texte": "Au Sénégal, la lutte n'est pas qu'un sport. C'est une passion populaire, une culture, une industrie, qui mobilise des milliers de supporters et brasse des sommes considérables.",
+      "audio": "assets/voice/s1a.mp3",
+      "mots": "assets/voice/s1a.words.json",
+      "debut": 0.6,
+      "duree": 9.326,
+      "fin": 9.926,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s1b",
+      "texte": "Mais une question revient avec insistance : le spectacle est-il en train de prendre le dessus sur le combat ?",
+      "audio": "assets/voice/s1b.mp3",
+      "mots": "assets/voice/s1b.words.json",
+      "debut": 10.276,
+      "duree": 5.799,
+      "fin": 16.075,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s2a",
+      "texte": "Dimanche 6 décembre 2026. Le premier face-à-face entre Siteu et Sa Thiès doit lancer la dernière ligne droite avant leur combat royal, prévu le 3 janvier 2027.",
+      "audio": "assets/voice/s2a.mp3",
+      "mots": "assets/voice/s2a.words.json",
+      "debut": 16.975,
+      "duree": 9.744,
+      "fin": 26.719,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s2b",
+      "texte": "Mais la confrontation verbale dégénère. Les deux lutteurs en viennent aux mains, devant les spectateurs et les organisateurs. La cérémonie est interrompue. Les forces de l'ordre interviennent.",
+      "audio": "assets/voice/s2b.mp3",
+      "mots": "assets/voice/s2b.words.json",
+      "debut": 27.069,
+      "duree": 10.475,
+      "fin": 37.544,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s2c",
+      "texte": "Les deux camps ne donnent pas la même version de l'origine de l'incident. Les responsabilités doivent donc être examinées par les instances compétentes.",
+      "audio": "assets/voice/s2c.mp3",
+      "mots": "assets/voice/s2c.words.json",
+      "debut": 37.894,
+      "duree": 7.419,
+      "fin": 45.313,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s3a",
+      "texte": "Dès le lendemain, la Fédération sénégalaise de lutte suspend, jusqu'à nouvel ordre, toutes les cérémonies promotionnelles de face-à-face.",
+      "audio": "assets/voice/s3a.mp3",
+      "mots": "assets/voice/s3a.words.json",
+      "debut": 46.213,
+      "duree": 7.053,
+      "fin": 53.266,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s3b",
+      "texte": "Et ce n'est pas une première : une mesure similaire avait déjà été prise la saison précédente, pour prévenir les débordements. Siteu et Sa Thiès sont également convoqués pour s'expliquer.",
+      "audio": "assets/voice/s3b.mp3",
+      "mots": "assets/voice/s3b.words.json",
+      "debut": 53.616,
+      "duree": 10.266,
+      "fin": 63.882,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s4a",
+      "texte": "Mais derrière cet incident se pose une question plus profonde. Les face-à-face sont devenus de véritables événements médiatiques.",
+      "audio": "assets/voice/s4a.mp3",
+      "mots": "assets/voice/s4a.words.json",
+      "debut": 64.782,
+      "duree": 6.635,
+      "fin": 71.417,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s4b",
+      "texte": "Provocations, déclarations choc, rivalités : tout cela attire les caméras, enflamme les réseaux sociaux et fait la promotion des combats. C'est aussi une réalité commerciale : plus une affiche fait parler, plus elle attire le public.",
+      "audio": "assets/voice/s4b.mp3",
+      "mots": "assets/voice/s4b.words.json",
+      "debut": 71.767,
+      "duree": 12.199,
+      "fin": 83.966,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s4c",
+      "texte": "Mais il existe une frontière entre créer une rivalité sportive et banaliser la violence. Car quand les confrontations débordent, ce ne sont pas seulement les lutteurs qui sont concernés. Supporters, organisateurs, sponsors, et l'image de toute la discipline peuvent en payer le prix.",
+      "audio": "assets/voice/s4c.mp3",
+      "mots": "assets/voice/s4c.words.json",
+      "debut": 84.316,
+      "duree": 15.909,
+      "fin": 100.225,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s5a",
+      "texte": "La lutte sénégalaise n'a pas besoin de perdre son caractère spectaculaire. Elle doit simplement préserver ce qui fait sa grandeur : le combat, la technique, le courage et la tradition.",
+      "audio": "assets/voice/s5a.mp3",
+      "mots": "assets/voice/s5a.words.json",
+      "debut": 101.125,
+      "duree": 9.874,
+      "fin": 110.999,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s5b",
+      "texte": "Alors, selon toi : les face-à-face sont-ils devenus indispensables à la promotion du Lamb, ou faut-il revoir complètement leur organisation ?",
+      "audio": "assets/voice/s5b.mp3",
+      "mots": "assets/voice/s5b.words.json",
+      "debut": 111.349,
+      "duree": 7.758,
+      "fin": 119.107,
+      "voix": "nicolas"
+    },
+    {
+      "id": "s5c",
+      "texte": "Le débat est ouvert.",
+      "audio": "assets/voice/s5c.mp3",
+      "mots": "assets/voice/s5c.words.json",
+      "debut": 119.457,
+      "duree": 1.332,
+      "fin": 120.789,
+      "voix": "nicolas"
+    }
+  ],
+  "html": [
+    "<audio id=\"s1a\" class=\"clip\" src=\"assets/voice/s1a.mp3\" data-start=\"0.6\" data-duration=\"9.326\" data-track-index=\"10\" data-volume=\"1\"></audio>",
+    "<audio id=\"s1b\" class=\"clip\" src=\"assets/voice/s1b.mp3\" data-start=\"10.276\" data-duration=\"5.799\" data-track-index=\"11\" data-volume=\"1\"></audio>",
+    "<audio id=\"s2a\" class=\"clip\" src=\"assets/voice/s2a.mp3\" data-start=\"16.975\" data-duration=\"9.744\" data-track-index=\"10\" data-volume=\"1\"></audio>",
+    "<audio id=\"s2b\" class=\"clip\" src=\"assets/voice/s2b.mp3\" data-start=\"27.069\" data-duration=\"10.475\" data-track-index=\"11\" data-volume=\"1\"></audio>",
+    "<audio id=\"s2c\" class=\"clip\" src=\"assets/voice/s2c.mp3\" data-start=\"37.894\" data-duration=\"7.419\" data-track-index=\"10\" data-volume=\"1\"></audio>",
+    "<audio id=\"s3a\" class=\"clip\" src=\"assets/voice/s3a.mp3\" data-start=\"46.213\" data-duration=\"7.053\" data-track-index=\"11\" data-volume=\"1\"></audio>",
+    "<audio id=\"s3b\" class=\"clip\" src=\"assets/voice/s3b.mp3\" data-start=\"53.616\" data-duration=\"10.266\" data-track-index=\"10\" data-volume=\"1\"></audio>",
+    "<audio id=\"s4a\" class=\"clip\" src=\"assets/voice/s4a.mp3\" data-start=\"64.782\" data-duration=\"6.635\" data-track-index=\"11\" data-volume=\"1\"></audio>",
+    "<audio id=\"s4b\" class=\"clip\" src=\"assets/voice/s4b.mp3\" data-start=\"71.767\" data-duration=\"12.199\" data-track-index=\"10\" data-volume=\"1\"></audio>",
+    "<audio id=\"s4c\" class=\"clip\" src=\"assets/voice/s4c.mp3\" data-start=\"84.316\" data-duration=\"15.909\" data-track-index=\"11\" data-volume=\"1\"></audio>",
+    "<audio id=\"s5a\" class=\"clip\" src=\"assets/voice/s5a.mp3\" data-start=\"101.125\" data-duration=\"9.874\" data-track-index=\"10\" data-volume=\"1\"></audio>",
+    "<audio id=\"s5b\" class=\"clip\" src=\"assets/voice/s5b.mp3\" data-start=\"111.349\" data-duration=\"7.758\" data-track-index=\"11\" data-volume=\"1\"></audio>",
+    "<audio id=\"s5c\" class=\"clip\" src=\"assets/voice/s5c.mp3\" data-start=\"119.457\" data-duration=\"1.332\" data-track-index=\"10\" data-volume=\"1\"></audio>"
+  ]
+}

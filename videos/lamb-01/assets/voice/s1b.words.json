@@ -1,0 +1,110 @@
+[
+  {
+    "id": "w0",
+    "text": "Mais",
+    "start": 0,
+    "end": 0.197
+  },
+  {
+    "id": "w1",
+    "text": "une",
+    "start": 0.279,
+    "end": 0.36
+  },
+  {
+    "id": "w2",
+    "text": "question",
+    "start": 0.383,
+    "end": 0.72
+  },
+  {
+    "id": "w3",
+    "text": "revient",
+    "start": 0.789,
+    "end": 1.115
+  },
+  {
+    "id": "w4",
+    "text": "avec",
+    "start": 1.173,
+    "end": 1.37
+  },
+  {
+    "id": "w5",
+    "text": "insistance :",
+    "start": 1.44,
+    "end": 2.159
+  },
+  {
+    "id": "w6",
+    "text": "le",
+    "start": 2.519,
+    "end": 2.612
+  },
+  {
+    "id": "w7",
+    "text": "spectacle",
+    "start": 2.647,
+    "end": 3.158
+  },
+  {
+    "id": "w8",
+    "text": "est-il",
+    "start": 3.181,
+    "end": 3.39
+  },
+  {
+    "id": "w9",
+    "text": "en",
+    "start": 3.448,
+    "end": 3.506
+  },
+  {
+    "id": "w10",
+    "text": "train",
+    "start": 3.553,
+    "end": 3.773
+  },
+  {
+    "id": "w11",
+    "text": "de",
+    "start": 3.831,
+    "end": 3.913
+  },
+  {
+    "id": "w12",
+    "text": "prendre",
+    "start": 3.971,
+    "end": 4.307
+  },
+  {
+    "id": "w13",
+    "text": "le",
+    "start": 4.342,
+    "end": 4.423
+  },
+  {
+    "id": "w14",
+    "text": "dessus",
+    "start": 4.481,
+    "end": 4.83
+  },
+  {
+    "id": "w15",
+    "text": "sur",
+    "start": 4.853,
+    "end": 4.992
+  },
+  {
+    "id": "w16",
+    "text": "le",
+    "start": 5.027,
+    "end": 5.097
+  },
+  {
+    "id": "w17",
+    "text": "combat ?",
+    "start": 5.143,
+    "end": 5.759
+  }
+]

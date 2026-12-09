@@ -1,0 +1,27 @@
+{
+  "nom": "s1b",
+  "texte": "Mais une question revient avec insistance : le spectacle est-il en train de prendre le dessus sur le combat ?",
+  "duree": 5.799,
+  "caracteres": 109,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s1b.mp3",
+    "mots": "s1b.words.json",
+    "srt": "s1b.srt"
+  },
+  "empreinte": "89dc02f534d171ad",
+  "cree_le": "2026-12-09T16:54:47.097Z"
+}

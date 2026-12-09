@@ -1,0 +1,27 @@
+{
+  "nom": "s2b",
+  "texte": "Mais la confrontation verbale dégénère. Les deux lutteurs en viennent aux mains, devant les spectateurs et les organisateurs. La cérémonie est interrompue. Les forces de l'ordre interviennent.",
+  "duree": 10.475,
+  "caracteres": 192,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s2b.mp3",
+    "mots": "s2b.words.json",
+    "srt": "s2b.srt"
+  },
+  "empreinte": "05f4a0851f3f4a90",
+  "cree_le": "2026-12-09T16:54:49.702Z"
+}

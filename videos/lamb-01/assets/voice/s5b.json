@@ -1,0 +1,27 @@
+{
+  "nom": "s5b",
+  "texte": "Alors, selon toi : les face-à-face sont-ils devenus indispensables à la promotion du Lamb, ou faut-il revoir complètement leur organisation ?",
+  "duree": 7.758,
+  "caracteres": 141,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "documentaire",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.7,
+    "similarityBoost": 0.8,
+    "style": 0.05,
+    "speed": 1.05,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "s5b.mp3",
+    "mots": "s5b.words.json",
+    "srt": "s5b.srt"
+  },
+  "empreinte": "e9652b6ff6ba03a0",
+  "cree_le": "2026-12-09T16:54:59.453Z"
+}
