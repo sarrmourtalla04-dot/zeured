@@ -1,0 +1,62 @@
+[
+  {
+    "id": "w0",
+    "text": "Vous",
+    "start": 0,
+    "end": 0.197
+  },
+  {
+    "id": "w1",
+    "text": "écrivez",
+    "start": 0.255,
+    "end": 0.615
+  },
+  {
+    "id": "w2",
+    "text": "le",
+    "start": 0.65,
+    "end": 0.731
+  },
+  {
+    "id": "w3",
+    "text": "texte,",
+    "start": 0.801,
+    "end": 1.242
+  },
+  {
+    "id": "w4",
+    "text": "l'intelligence",
+    "start": 1.265,
+    "end": 1.881
+  },
+  {
+    "id": "w5",
+    "text": "artificielle",
+    "start": 1.904,
+    "end": 2.531
+  },
+  {
+    "id": "w6",
+    "text": "lui",
+    "start": 2.554,
+    "end": 2.659
+  },
+  {
+    "id": "w7",
+    "text": "donne",
+    "start": 2.705,
+    "end": 2.914
+  },
+  {
+    "id": "w8",
+    "text": "une",
+    "start": 2.937,
+    "end": 3.03
+  },
+  {
+    "id": "w9",
+    "text": "voix.",
+    "start": 3.077,
+    "end": 3.622
+  }
+]

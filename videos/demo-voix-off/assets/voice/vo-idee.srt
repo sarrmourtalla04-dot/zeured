@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:02,659
+Vous écrivez le texte, l'intelligence artificielle lui
+
+2
+00:00:02,705 --> 00:00:03,622
+donne une voix.

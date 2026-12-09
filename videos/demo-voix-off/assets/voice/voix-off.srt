@@ -1,0 +1,19 @@
+1
+00:00:00,500 --> 00:00:03,797
+Bienvenue dans Zeured, votre studio vidéo automatisé.
+
+2
+00:00:04,344 --> 00:00:07,003
+Vous écrivez le texte, l'intelligence artificielle lui
+
+3
+00:00:07,049 --> 00:00:07,966
+donne une voix.
+
+4
+00:00:08,501 --> 00:00:10,591
+Et chaque animation se cale exactement sur
+
+5
+00:00:10,626 --> 00:00:11,334
+la parole.

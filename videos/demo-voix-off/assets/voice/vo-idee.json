@@ -1,0 +1,27 @@
+{
+  "nom": "vo-idee",
+  "texte": "Vous écrivez le texte, l'intelligence artificielle lui donne une voix.",
+  "duree": 3.657,
+  "caracteres": 70,
+  "voix": {
+    "nom": "jeanne",
+    "id": "txtf1EDouKke753vN8SL"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "narration",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.5,
+    "similarityBoost": 0.75,
+    "style": 0.15,
+    "speed": 1,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "vo-idee.mp3",
+    "mots": "vo-idee.words.json",
+    "srt": "vo-idee.srt"
+  },
+  "empreinte": "daff31e5d744e3e3",
+  "cree_le": "2026-12-09T15:56:12.383Z"
+}

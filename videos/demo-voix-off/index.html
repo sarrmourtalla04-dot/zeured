@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --ground: #0d0f1a; --ink: #f5f3ee; --accent: #ffb547; --font-display: sans-serif; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 100%; height: 100%; font-family: var(--font-display); }
+      .titre { position: absolute; top: 330px; left: 0; width: 100%; text-align: center; color: var(--ink); font-size: 150px; font-weight: 700; letter-spacing: -0.03em; }
+      .cap { position: absolute; bottom: 110px; left: 0; width: 100%; text-align: center; color: var(--ink); font-size: 64px; font-weight: 600; overflow: visible; }
+      .cap .w { opacity: 0.35; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12.2" data-width="1920" data-height="1080">
+      <!-- Voix off ElevenLabs : générées par  npm run voix -- lot voix-off/exemples/script-demo.json -->
+      <audio id="vo-intro" class="clip" src="assets/voice/vo-intro.mp3" data-start="0.5" data-duration="3.344" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-idee" class="clip" src="assets/voice/vo-idee.mp3" data-start="4.344" data-duration="3.657" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-final" class="clip" src="assets/voice/vo-final.mp3" data-start="8.501" data-duration="2.873" data-track-index="10" data-volume="1"></audio>
+      <h1 id="titre-1" class="titre clip" data-start="0.5" data-duration="3.644" data-track-index="1">Zeured</h1>
+      <h1 id="titre-2" class="titre clip" data-start="4.344" data-duration="3.957" data-track-index="1">Texte → Voix</h1>
+      <h1 id="titre-3" class="titre clip" data-start="8.501" data-duration="3.173" data-track-index="1">Synchronisé</h1>
+      <p id="cap-1" class="cap clip" data-start="0.5" data-duration="1.293" data-track-index="2"><span class="w" data-t="0">Bienvenue</span> <span class="w" data-t="0.476">dans</span> <span class="w" data-t="0.662">Zeured,</span></p>
+      <p id="cap-2" class="cap clip" data-start="1.789" data-duration="2.128" data-track-index="2"><span class="w" data-t="0">votre</span> <span class="w" data-t="0.278">studio</span> <span class="w" data-t="0.627">vidéo</span> <span class="w" data-t="1.056">automatisé.</span></p>
+      <p id="cap-3" class="cap clip" data-start="4.344" data-duration="1.362" data-track-index="2"><span class="w" data-t="0">Vous</span> <span class="w" data-t="0.255">écrivez</span> <span class="w" data-t="0.65">le</span> <span class="w" data-t="0.801">texte,</span></p>
+      <p id="cap-4" class="cap clip" data-start="5.609" data-duration="1.885" data-track-index="2"><span class="w" data-t="0">l'intelligence</span> <span class="w" data-t="0.639">artificielle</span> <span class="w" data-t="1.289">lui</span> <span class="w" data-t="1.44">donne</span> <span class="w" data-t="1.672">une</span></p>
+      <p id="cap-5" class="cap clip" data-start="7.421" data-duration="0.665" data-track-index="2"><span class="w" data-t="0">voix.</span></p>
+      <p id="cap-6" class="cap clip" data-start="8.501" data-duration="1.42" data-track-index="2"><span class="w" data-t="0">Et</span> <span class="w" data-t="0.163">chaque</span> <span class="w" data-t="0.418">animation</span> <span class="w" data-t="0.952">se</span> <span class="w" data-t="1.103">cale</span></p>
+      <p id="cap-7" class="cap clip" data-start="9.825" data-duration="1.629" data-track-index="2"><span class="w" data-t="0">exactement</span> <span class="w" data-t="0.626">sur</span> <span class="w" data-t="0.801">la</span> <span class="w" data-t="0.905">parole.</span></p>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // Titres : entrée au début de chaque réplique (data-start = début de la voix)
+      document.querySelectorAll(".titre").forEach((el) => {
+        const s = parseFloat(el.dataset.start), d = parseFloat(el.dataset.duration);
+        tl.fromTo(el, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, s);
+        tl.to(el, { opacity: 0, y: -20, duration: 0.3, ease: "power2.in" }, s + d - 0.3);
+      });
+      // Sous-titres : chaque mot s'allume à l'instant exact où il est prononcé (minutage ElevenLabs)
+      document.querySelectorAll(".cap").forEach((el) => {
+        const s = parseFloat(el.dataset.start), d = parseFloat(el.dataset.duration);
+        tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.08 }, s);
+        el.querySelectorAll(".w").forEach((w) => tl.to(w, { opacity: 1, color: "#ffb547", duration: 0.06 }, s + parseFloat(w.dataset.t)));
+        el.querySelectorAll(".w").forEach((w) => tl.to(w, { color: "#f5f3ee", duration: 0.1 }, s + parseFloat(w.dataset.t) + 0.25));
+        tl.to(el, { opacity: 0, duration: 0.1, ease: "power2.in" }, s + d - 0.1);
+        tl.set(el, { opacity: 0, visibility: "hidden" }, s + d);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

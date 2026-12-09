@@ -1,0 +1,22 @@
+# --- Secrets : ne JAMAIS publier ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.hyperframes/credentials*
+
+# --- Dépendances / caches ---
+node_modules/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# --- Rendus vidéo lourds (gardés en local) ---
+renders/
+out/
+*.mp4
+
+# --- État local HyperFrames (caches, rapports, verrous) ---
+.hyperframes/

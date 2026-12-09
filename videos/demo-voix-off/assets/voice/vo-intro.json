@@ -1,0 +1,27 @@
+{
+  "nom": "vo-intro",
+  "texte": "Bienvenue dans Zeured, votre studio vidéo automatisé.",
+  "duree": 3.344,
+  "caracteres": 53,
+  "voix": {
+    "nom": "nicolas",
+    "id": "aQROLel5sQbj1vuIVi6B"
+  },
+  "modele": "eleven_multilingual_v2",
+  "style": "narration",
+  "langue": "fr",
+  "reglages": {
+    "stability": 0.5,
+    "similarityBoost": 0.75,
+    "style": 0.15,
+    "speed": 1,
+    "useSpeakerBoost": true
+  },
+  "fichiers": {
+    "audio": "vo-intro.mp3",
+    "mots": "vo-intro.words.json",
+    "srt": "vo-intro.srt"
+  },
+  "empreinte": "098287d0cf93e760",
+  "cree_le": "2026-12-09T15:56:09.548Z"
+}

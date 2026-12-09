@@ -1,0 +1,41 @@
+{
+  "genere_par": "scripts/voix-off.mjs",
+  "duree_totale": 11.374,
+  "pistes": [
+    {
+      "id": "vo-intro",
+      "texte": "Bienvenue dans Zeured, votre studio vidéo automatisé.",
+      "audio": "assets/voice/vo-intro.mp3",
+      "mots": "assets/voice/vo-intro.words.json",
+      "debut": 0.5,
+      "duree": 3.344,
+      "fin": 3.844,
+      "voix": "nicolas"
+    },
+    {
+      "id": "vo-idee",
+      "texte": "Vous écrivez le texte, l'intelligence artificielle lui donne une voix.",
+      "audio": "assets/voice/vo-idee.mp3",
+      "mots": "assets/voice/vo-idee.words.json",
+      "debut": 4.344,
+      "duree": 3.657,
+      "fin": 8.001,
+      "voix": "jeanne"
+    },
+    {
+      "id": "vo-final",
+      "texte": "Et chaque animation se cale exactement sur la parole.",
+      "audio": "assets/voice/vo-final.mp3",
+      "mots": "assets/voice/vo-final.words.json",
+      "debut": 8.501,
+      "duree": 2.873,
+      "fin": 11.374,
+      "voix": "nicolas"
+    }
+  ],
+  "html": [
+    "<audio id=\"vo-intro\" class=\"clip\" src=\"assets/voice/vo-intro.mp3\" data-start=\"0.5\" data-duration=\"3.344\" data-track-index=\"10\" data-volume=\"1\"></audio>",
+    "<audio id=\"vo-idee\" class=\"clip\" src=\"assets/voice/vo-idee.mp3\" data-start=\"4.344\" data-duration=\"3.657\" data-track-index=\"11\" data-volume=\"1\"></audio>",
+    "<audio id=\"vo-final\" class=\"clip\" src=\"assets/voice/vo-final.mp3\" data-start=\"8.501\" data-duration=\"2.873\" data-track-index=\"10\" data-volume=\"1\"></audio>"
+  ]
+}

@@ -1,0 +1,20 @@
+#!/bin/sh
+# Bloque tout commit qui contient une clé API (ElevenLabs, HeyGen…) ou un fichier .env.
+fail=0
+staged=$(git diff --cached --name-only --diff-filter=ACM)
+
+for f in $staged; do
+  case "$f" in
+    .env.example) ;;
+    .env|.env.*|*/.env|*/.env.*) echo "⛔ Fichier secret indexé : $f (retirez-le : git rm --cached $f)"; fail=1 ;;
+  esac
+done
+
+# Clés ElevenLabs (sk_ + 40 car. ou plus) et variables remplies en clair
+if git diff --cached -U0 | grep -E '^\+' | grep -vE '^\+\+\+' \
+   | grep -nE 'sk_[A-Za-z0-9]{40,}|(ELEVENLABS|HEYGEN)_API_KEY *[=:] *["'"'"']?[A-Za-z0-9_-]{16,}' ; then
+  echo "⛔ Une clé API semble présente dans les modifications ci-dessus. Commit annulé."
+  fail=1
+fi
+
+[ $fail -eq 0 ] || { echo "   (en cas de faux positif : git commit --no-verify)"; exit 1; }

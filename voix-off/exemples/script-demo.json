@@ -1,0 +1,13 @@
+{
+  "projet": "../../videos/demo-voix-off",
+  "voix": "nicolas",
+  "modele": "eleven_multilingual_v2",
+  "style": "narration",
+  "debut": 0.5,
+  "pause": 0.5,
+  "lignes": [
+    { "id": "vo-intro",   "texte": "Bienvenue dans Zeured, votre studio vidéo automatisé." },
+    { "id": "vo-idee",    "texte": "Vous écrivez le texte, l'intelligence artificielle lui donne une voix.", "voix": "jeanne" },
+    { "id": "vo-final",   "texte": "Et chaque animation se cale exactement sur la parole.", "style": "publicite", "pause_apres": 0.8 }
+  ]
+}

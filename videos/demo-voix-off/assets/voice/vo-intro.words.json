@@ -1,0 +1,44 @@
+[
+  {
+    "id": "w0",
+    "text": "Bienvenue",
+    "start": 0,
+    "end": 0.441
+  },
+  {
+    "id": "w1",
+    "text": "dans",
+    "start": 0.476,
+    "end": 0.639
+  },
+  {
+    "id": "w2",
+    "text": "Zeured,",
+    "start": 0.662,
+    "end": 1.173
+  },
+  {
+    "id": "w3",
+    "text": "votre",
+    "start": 1.289,
+    "end": 1.533
+  },
+  {
+    "id": "w4",
+    "text": "studio",
+    "start": 1.567,
+    "end": 1.869
+  },
+  {
+    "id": "w5",
+    "text": "vidéo",
+    "start": 1.916,
+    "end": 2.287
+  },
+  {
+    "id": "w6",
+    "text": "automatisé.",
+    "start": 2.345,
+    "end": 3.297
+  }
+]

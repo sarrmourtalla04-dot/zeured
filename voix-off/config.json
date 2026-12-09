@@ -1,0 +1,48 @@
+{
+  "dossierSortie": "voix-off/sorties",
+  "modele": "eleven_multilingual_v2",
+  "voix": "nicolas",
+  "style": "narration",
+  "langue": "fr",
+  "formatAudio": "mp3_44100_128",
+
+  "modeles": {
+    "eleven_multilingual_v2": "Le plus stable et naturel pour la narration longue. Balises <break time=\"1.0s\" /> acceptées.",
+    "eleven_v3": "Le plus expressif : balises d'émotion [whispers] [excited] [laughs] [sighs]… 5 000 caractères max par requête.",
+    "eleven_v4": "Dernière génération, expressive, textes très longs.",
+    "eleven_flash_v2_5": "Très rapide et deux fois moins cher en crédits : idéal pour les brouillons."
+  },
+
+  "voix_catalogue": {
+    "nicolas":   { "id": "aQROLel5sQbj1vuIVi6B", "langue": "fr", "description": "Homme, accent parisien, narrateur" },
+    "guillaume": { "id": "Qrl71rx6Yg8RvyPYRGCQ", "langue": "fr", "description": "Homme, narrateur posé" },
+    "julien":    { "id": "fnoOtHjtLbYs6mOpUSdr", "langue": "fr", "description": "Homme, accent parisien, narrateur" },
+    "adrien":    { "id": "TTtB1x9U8PF0Vgf20IAP", "langue": "fr", "description": "Homme, voix grave, chaleureuse et rassurante" },
+    "paul":      { "id": "5l4ttmr4SKNgi0HnOelT", "langue": "fr", "description": "Homme, voix grave de narrateur" },
+    "hugo":      { "id": "DbbNuBL7lf62XwY7arQb", "langue": "fr", "description": "Homme, sérieux et professionnel (publicité)" },
+    "leo":       { "id": "AfbuxQ9DVtS4azaxN1W7", "langue": "fr", "description": "Homme, accent parisien, rassurant et dynamique" },
+    "maxime":    { "id": "5Qfm4RqcAer0xoyWtoHC", "langue": "fr", "description": "Homme, jeune et décontracté" },
+    "jeanne":    { "id": "txtf1EDouKke753vN8SL", "langue": "fr", "description": "Femme, accent parisien, narratrice" },
+    "victoria":  { "id": "O31r762Gb3WFygrEOGh0", "langue": "fr", "description": "Femme, accent parisien, créatrice de contenu" },
+    "audrey":    { "id": "McVZB9hVxVSk3Equu8EH", "langue": "fr", "description": "Femme, énergique (publicité)" },
+    "manon":     { "id": "m5U7XCsc8v988k2RJAqN", "langue": "fr", "description": "Femme, sérieuse et spontanée (publicité)" },
+    "adina":     { "id": "FvmvwvObRqIHojkEGh5N", "langue": "fr", "description": "Femme, jeune et joyeuse (réseaux sociaux)" },
+    "emilie":    { "id": "d3AXX0BlgJHYFCuH9X88", "langue": "fr", "description": "Femme, animatrice de podcast" },
+    "lucie":     { "id": "YxrwjAKoUKULGd0g8K9Y", "langue": "fr", "description": "Femme, ton conversationnel" },
+    "alexandre": { "id": "IPgYtHTNLjC7Bq7IPHrm", "langue": "fr", "description": "Homme, accent québécois, professionnel" },
+    "jeanne-qc": { "id": "K7gx0ylJdff0yjM2uVQS", "langue": "fr", "description": "Femme, accent québécois, pédagogique" },
+    "river":     { "id": "SAz9YHcvj6GT2YYXdXww", "langue": "en", "description": "Neutre, anglais — narrateur officiel des vidéos HyperFrames" },
+    "george":    { "id": "JBFqnCBsd6RMkjVDRZzb", "langue": "en", "description": "Homme, anglais britannique, conteur" },
+    "alice":     { "id": "Xb7hH8MSUJpSbSDYk0k2", "langue": "en", "description": "Femme, anglais britannique, pédagogue" }
+  },
+
+  "styles": {
+    "narration":    { "description": "Narration naturelle et équilibrée",           "stabilite": 0.50, "similarite": 0.75, "expressivite": 0.15, "vitesse": 1.00 },
+    "documentaire": { "description": "Posé, grave, régulier",                        "stabilite": 0.70, "similarite": 0.80, "expressivite": 0.05, "vitesse": 0.95 },
+    "pedagogique":  { "description": "Clair et lent, pour tutoriels",               "stabilite": 0.65, "similarite": 0.75, "expressivite": 0.10, "vitesse": 0.90 },
+    "publicite":    { "description": "Énergique, punchy",                            "stabilite": 0.35, "similarite": 0.75, "expressivite": 0.45, "vitesse": 1.08 },
+    "reseaux":      { "description": "Dynamique pour TikTok / Reels / Shorts",       "stabilite": 0.30, "similarite": 0.70, "expressivite": 0.50, "vitesse": 1.12 },
+    "emotion":      { "description": "Très expressif, intonation variée",            "stabilite": 0.25, "similarite": 0.75, "expressivite": 0.65, "vitesse": 1.00 },
+    "calme":        { "description": "Doux, méditatif, lent",                        "stabilite": 0.80, "similarite": 0.75, "expressivite": 0.00, "vitesse": 0.85 }
+  }
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "w0",
+    "text": "Bienvenue",
+    "start": 0.5,
+    "end": 0.941,
+    "piste": "vo-intro"
+  },
+  {
+    "id": "w1",
+    "text": "dans",
+    "start": 0.976,
+    "end": 1.139,
+    "piste": "vo-intro"
+  },
+  {
+    "id": "w2",
+    "text": "Zeured,",
+    "start": 1.162,
+    "end": 1.673,
+    "piste": "vo-intro"
+  },
+  {
+    "id": "w3",
+    "text": "votre",
+    "start": 1.789,
+    "end": 2.033,
+    "piste": "vo-intro"
+  },
+  {
+    "id": "w4",
+    "text": "studio",
+    "start": 2.067,
+    "end": 2.369,
+    "piste": "vo-intro"
+  },
+  {
+    "id": "w5",
+    "text": "vidéo",
+    "start": 2.416,
+    "end": 2.787,
+    "piste": "vo-intro"
+  },
+  {
+    "id": "w6",
+    "text": "automatisé.",
+    "start": 2.845,
+    "end": 3.797,
+    "piste": "vo-intro"
+  },
+  {
+    "id": "w7",
+    "text": "Vous",
+    "start": 4.344,
+    "end": 4.541,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w8",
+    "text": "écrivez",
+    "start": 4.599,
+    "end": 4.959,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w9",
+    "text": "le",
+    "start": 4.994,
+    "end": 5.075,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w10",
+    "text": "texte,",
+    "start": 5.145,
+    "end": 5.586,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w11",
+    "text": "l'intelligence",
+    "start": 5.609,
+    "end": 6.225,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w12",
+    "text": "artificielle",
+    "start": 6.248,
+    "end": 6.875,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w13",
+    "text": "lui",
+    "start": 6.898,
+    "end": 7.003,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w14",
+    "text": "donne",
+    "start": 7.049,
+    "end": 7.258,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w15",
+    "text": "une",
+    "start": 7.281,
+    "end": 7.374,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w16",
+    "text": "voix.",
+    "start": 7.421,
+    "end": 7.966,
+    "piste": "vo-idee"
+  },
+  {
+    "id": "w17",
+    "text": "Et",
+    "start": 8.501,
+    "end": 8.629,
+    "piste": "vo-final"
+  },
+  {
+    "id": "w18",
+    "text": "chaque",
+    "start": 8.664,
+    "end": 8.896,
+    "piste": "vo-final"
+  },
+  {
+    "id": "w19",
+    "text": "animation",
+    "start": 8.919,
+    "end": 9.407,
+    "piste": "vo-final"
+  },
+  {
+    "id": "w20",
+    "text": "se",
+    "start": 9.453,
+    "end": 9.546,
+    "piste": "vo-final"
+  },
+  {
+    "id": "w21",
+    "text": "cale",
+    "start": 9.604,
+    "end": 9.801,
+    "piste": "vo-final"
+  },
+  {
+    "id": "w22",
+    "text": "exactement",
+    "start": 9.825,
+    "end": 10.417,
+    "piste": "vo-final"
+  },
+  {
+    "id": "w23",
+    "text": "sur",
+    "start": 10.451,
+    "end": 10.591,
+    "piste": "vo-final"
+  },
+  {
+    "id": "w24",
+    "text": "la",
+    "start": 10.626,
+    "end": 10.684,
+    "piste": "vo-final"
+  },
+  {
+    "id": "w25",
+    "text": "parole.",
+    "start": 10.73,
+    "end": 11.334,
+    "piste": "vo-final"
+  }
+]
