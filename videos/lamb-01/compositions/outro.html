@@ -1,0 +1,41 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#070707;font-family:Inter,sans-serif;color:#F5F2EA}
+#root .clip{position:absolute;inset:0}
+#root .full{position:absolute;inset:0;overflow:hidden}
+#root .cam{position:absolute;inset:0;transform-origin:50% 50%}
+#root .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#root .dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,7,.55) 0%,rgba(7,7,7,.15) 30%,rgba(7,7,7,.25) 55%,rgba(7,7,7,.92) 100%)}
+#root .credit{position:absolute;left:120px;top:1040px;font:600 28px/1 Inter,sans-serif;color:rgba(245,242,234,.78);letter-spacing:.02em;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+#root .t{position:absolute;left:120px;width:768px;color:#F5F2EA}
+#root .big{font-family:"League Gothic",sans-serif;text-transform:uppercase;line-height:.88;letter-spacing:.005em}
+#root .mono{font-family:"Space Mono",monospace;letter-spacing:.04em}
+#root .gold{color:#E8B10E}
+#root .w{display:inline-block}
+#root .tag{position:absolute;left:120px;top:300px;font:700 28px/1 "Space Mono",monospace;color:#E8B10E;letter-spacing:.12em}
+#root .tag i{display:inline-block;width:64px;height:3px;background:#E8B10E;vertical-align:middle;margin-right:18px}
+#root .card{position:absolute;background:#F5F2EA;padding:14px 14px 18px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+#root .card img{display:block;width:100%;height:100%;object-fit:cover}
+#root .lbl{position:absolute;font:800 30px/1.1 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;background:#E8B10E;color:#070707;padding:10px 16px}
+
+</style>
+<div id="root" data-composition-id="outro" data-width="1080" data-height="1920">
+<div id="o-f" class="clip " data-start="0" data-duration="9" data-track-index="1" style="z-index:1" ><div class="full" data-layout-allow-overflow><img id="o-f-img" class="ph g-none"  src="assets/img/fond.jpg"></div></div>
+<div id="o-roll" class="clip " data-start="0" data-duration="9" data-track-index="2" style="z-index:2" ><div class="full" data-layout-allow-overflow><div id="o-in" style="position:absolute;left:120px;top:0;width:660px" data-layout-ignore>
+    <div class="big" style="font-size:120px;line-height:.9;margin-bottom:20px">LAMB <span class="gold">01</span></div>
+    <div style="font:800 38px/1.2 Inter;text-transform:uppercase;margin-bottom:60px">La lutte sénégalaise :<br>quand le spectacle dépasse le sport</div>
+    <div style="margin-bottom:46px"><div class="mono gold" style="font-size:30px;font-weight:700;letter-spacing:.12em;margin-bottom:14px">NARRATION</div><div style="font:600 32px/1.35 Inter">Voix de synthèse ElevenLabs (voix « Nicolas »)</div></div>
+    <div style="margin-bottom:46px"><div class="mono gold" style="font-size:30px;font-weight:700;letter-spacing:.12em;margin-bottom:14px">MUSIQUE & BRUITAGES</div><div style="font:600 32px/1.35 Inter">Générés avec ElevenLabs</div></div>
+    <div style="margin-bottom:46px"><div class="mono gold" style="font-size:30px;font-weight:700;letter-spacing:.12em;margin-bottom:14px">PHOTOS DE PRESSE</div><div style="font:600 32px/1.35 Inter">PressAfrik</div><div style="font:600 32px/1.35 Inter">Senego</div><div style="font:600 32px/1.35 Inter">wiwsport</div><div style="font:600 32px/1.35 Inter">AP / Misper Apawu (via Sport News Africa)</div><div style="font:600 32px/1.35 Inter">wiwsport (capture vidéo, via Senego)</div></div>
+    <div style="margin-bottom:46px"><div class="mono gold" style="font-size:30px;font-weight:700;letter-spacing:.12em;margin-bottom:14px">PHOTOS WIKIMEDIA COMMONS</div><div style="font:600 32px/1.35 Inter">Stany93 (CC BY-SA 4.0)</div><div style="font:600 32px/1.35 Inter">M.GADJ! (CC BY-SA 4.0)</div><div style="font:600 32px/1.35 Inter">Lifelame44 (CC BY-SA 4.0)</div><div style="font:600 32px/1.35 Inter">Pierre-Yves Beaudouin (CC BY-SA 3.0)</div><div style="font:600 32px/1.35 Inter">Général Abdoulaye Fall (CC BY-SA 4.0)</div></div>
+    <div style="margin-bottom:46px"><div class="mono gold" style="font-size:30px;font-weight:700;letter-spacing:.12em;margin-bottom:14px">SOURCES</div><div style="font:600 32px/1.35 Inter">Senego</div><div style="font:600 32px/1.35 Inter">PressAfrik</div><div style="font:600 32px/1.35 Inter">Sport News Africa</div><div style="font:600 32px/1.35 Inter">Seneweb</div><div style="font:600 32px/1.35 Inter">Xibaaru</div><div style="font:600 32px/1.35 Inter">Leral</div><div style="font:600 32px/1.35 Inter">Xalaat TV</div><div style="font:600 32px/1.35 Inter">Afrik.com</div><div style="font:600 32px/1.35 Inter">wiwsport</div></div>
+    <div style="margin-bottom:46px"><div class="mono gold" style="font-size:30px;font-weight:700;letter-spacing:.12em;margin-bottom:14px">VÉRIFICATION</div><div style="font:600 32px/1.35 Inter">Faits vérifiés le 9 décembre 2026. Aucune responsabilité n'est établie à ce jour.</div></div>
+  </div></div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#o-f-img",{scale:1.08},{scale:1,duration:9,ease:"none"},0);
+tl.fromTo("#o-in",{y:1250},{y:-1550,duration:9,ease:"none"},0);
+window.__timelines["outro"] = tl;
+</script>
+</template>

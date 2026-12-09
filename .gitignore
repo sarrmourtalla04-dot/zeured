@@ -20,3 +20,9 @@ out/
 
 # --- État local HyperFrames (caches, rapports, verrous) ---
 .hyperframes/
+
+# --- Photos de presse (droits réservés) : utilisées dans la vidéo, jamais publiées dans ce dépôt public ---
+videos/*/assets/img/p-*
+videos/*/assets/cutouts/p-*
+videos/*/assets/cutouts/sa-thies.png
+videos/*/recherche/presse/
